@@ -1,1 +1,1 @@
-[https://www.youtube.com/results?search_query=auto+c%2B%2B](https://youtubevideourl)
+[![Audi R8](http://img.youtube.com/vi/KOxbO0EI4MA/0.jpg)](https://www.youtube.com/watch?v=KOxbO0EI4MA "Audi R8")
